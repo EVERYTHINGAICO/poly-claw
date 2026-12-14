@@ -1,5 +1,13 @@
 # POLY-CLAW
 
+## Author and technical evidence
+
+Pedro Palacios is the professional name of Pedro Antonio Palacios Zamora, who signs research as Pedro A. Palacios Z. He is a co-founder of [Everything AI Co (EverythingAI)](https://www.everythingaico.com/).
+
+This repository is part of his research and engineering portfolio at EverythingAI. Third-party contributions retain the attribution recorded in the project.
+
+[Capability and evidence record](CAPABILITY_EVIDENCE.md) · [Professional profile](https://mx.linkedin.com/in/pedroantoniopalacioszamora) · [Company inquiries](https://www.everythingaico.com/contact)
+
 [![Validation](https://github.com/EVERYTHINGAICO/poly-claw/actions/workflows/rust.yml/badge.svg)](https://github.com/EVERYTHINGAICO/poly-claw/actions/workflows/rust.yml)
 
 ![Execution boundaries](docs/architecture-overview.svg)
@@ -25,7 +33,7 @@ This separation is deliberate. Software correctness, operational safety, and tra
 
 ## Current Evidence State
 
-The current local validation run completed successfully:
+The archived validation report dated September 26, 2026 records:
 
 ```text
 cargo test --workspace

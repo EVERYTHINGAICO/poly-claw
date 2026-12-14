@@ -3,6 +3,9 @@ title: "POLY-CLAW: Rust Execution Architecture for Polymarket Research"
 message: "If you use this research software, please cite it."
 type: software
 authors:
+  - family-names: "Palacios Zamora"
+    given-names: "Pedro Antonio"
+    affiliation: "Everything AI Co"
   - name: "Everything AI Co"
 repository-code: "https://github.com/EVERYTHINGAICO/poly-claw"
 abstract: "Experimental Rust research system for Polymarket execution architecture, risk gating, market lifecycle tracking, persistence, and reconciliation."
